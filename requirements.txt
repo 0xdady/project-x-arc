@@ -1,0 +1,6 @@
+ccxt
+pydantic
+pydantic-settings
+loguru
+backoff
+aiohttp
